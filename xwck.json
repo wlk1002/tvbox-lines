@@ -1,0 +1,11 @@
+{
+    "info": "按 2026-12-22 实测整理，仅保留可用线路；ghfast.top 已失效，原依赖它的三条统一改用 gh-proxy.org 前缀",
+    "urls": [
+        { "url": "https://9280.kstore.vip/newwex.json", "name": "王二小" },
+        { "url": "http://tvbox.xn--4kq62z5rby2qupq9ub.top", "name": "王二小备" },
+        { "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/20260103.json", "name": "你懂的" },
+        { "url": "https://gh-proxy.org/https://raw.githubusercontent.com/yigedashu/xwck/refs/heads/main/lrzy/api.json", "name": "小伟" },
+        { "url": "https://gh-proxy.org/https://raw.githubusercontent.com/ggrrttyyiii/CatVodSpider/refs/heads/main/json/demo.json", "name": "小米" },
+        { "url": "http://xn--z7x900a.net/", "name": "肥猫" }
+    ]
+}

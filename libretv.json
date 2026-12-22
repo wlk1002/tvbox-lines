@@ -1,0 +1,11 @@
+{
+  "name": "TVBox线路里的直播源",
+  "version": 2,
+  "exportedAt": 1797912976072,
+  "sources": [],
+  "liveSources": [
+    { "name": "YanG 聚合", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/YanG-1989/m3u/main/Gather.m3u" },
+    { "name": "suxuang IPv4", "url": "https://gh-proxy.org/https://raw.githubusercontent.com/suxuang/myIPTV/main/ipv4.m3u" },
+    { "name": "综合直播", "url": "http://193.123.86.190:14888/TV/iptv.php" }
+  ]
+}
